@@ -1,0 +1,32 @@
+Puzzle game: shoot coloured balls into a chain that rolls along a spiral.
+
+| Status | Tested in master 7879c6b |
+|---|---|
+| ⚪ Not rated | 🟡 Game loop |
+
+## Screenshots (master 7879c6b)
+
+| boot, 0:10 | title, 0:13 | demo loop (1 of 2) ▶ |
+|---|---|---|
+| <img src="images/master-7879c6b/ballistic/boot.png" width="360"> | <img src="images/master-7879c6b/ballistic/title.png" width="360"> | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/ballistic/stage-mode-scores.mp4"><img src="images/master-7879c6b/ballistic/stage-mode-scores.png" width="360"></a> |
+
+## Demo loops
+
+What the game plays by itself between showings of its title screen, recorded with sound (click a still for the video) and compared with the reference recording: how many frames look alike, and how closely the loudness of the sound follows the reference's (1 = the same).
+
+| Video | Demo | Frames (reference) | Length | Picture alike | Sound | Timing |
+|---|---|---|---|---|---|---|
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/ballistic/stage-mode-scores.mp4"><img src="images/master-7879c6b/ballistic/stage-mode-scores.png" width="240"></a> | Stage Mode scores | 1231–3149 | 0:32 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/ballistic/panic-mode-scores.mp4"><img src="images/master-7879c6b/ballistic/panic-mode-scores.png" width="240"></a> | Panic Mode scores | 4052–5973 | 0:32 | 100% | 1.00 | as the reference |
+
+## History
+
+| Release | Tested on | Tested | Demo loops alike |
+|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Game loop | 2 of 2 |
+
+## Reports
+
+- **an older version**, GameCompatibility.txt in the repository: Close to perfect.
+
+Test spec: [tests/games/ballistic.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/ballistic.toml)

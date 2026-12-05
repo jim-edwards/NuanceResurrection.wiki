@@ -1,0 +1,340 @@
+{
+ "release": "master 7879c6b",
+ "slug": "master-7879c6b",
+ "commit": "7879c6bb2fa9e6a956cdb54802d18d8859c6cb3e",
+ "date": "2026-12-05",
+ "games": {
+  "ambient-monsters": {
+   "name": "Ambient Monsters",
+   "reached": "black-screen",
+   "demos": {}
+  },
+  "atari-2600-pac-man": {
+   "name": "Atari 2600 Pac-Man",
+   "reached": "title",
+   "demos": {}
+  },
+  "atari-800-emulator": {
+   "name": "Atari 800 Emulator",
+   "reached": "boots",
+   "demos": {}
+  },
+  "atari-c64-video-game-music-player": {
+   "name": "Atari & C64 Video Game Music Player",
+   "reached": "black-screen",
+   "demos": {}
+  },
+  "ballistic": {
+   "name": "Ballistic",
+   "reached": "game-loop",
+   "demos": {
+    "Stage Mode scores": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Panic Mode scores": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
+  },
+  "bomb": {
+   "name": "Bomb",
+   "reached": "title",
+   "demos": {}
+  },
+  "breakout": {
+   "name": "Breakout",
+   "reached": "title",
+   "demos": {}
+  },
+  "chomp": {
+   "name": "Chomp",
+   "reached": "title",
+   "demos": {}
+  },
+  "crayon-shin-chan-3-re-signed": {
+   "name": "Crayon Shin-chan 3 (Re-signed)",
+   "reached": "not-loading",
+   "demos": {}
+  },
+  "crayon-shin-chan-3": {
+   "name": "Crayon Shin-chan 3 (Jjangguneun Monmallyeo 3)",
+   "reached": "title",
+   "demos": {
+    "intro": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
+  },
+  "decaying-orbit": {
+   "name": "Decaying Orbit",
+   "reached": "boots",
+   "demos": {}
+  },
+  "doom-aries-3": {
+   "name": "Doom (Aries 3)",
+   "reached": "boots",
+   "demos": {}
+  },
+  "doom": {
+   "name": "Doom",
+   "reached": "boots",
+   "demos": {}
+  },
+  "freefall-3050ad": {
+   "name": "Freefall 3050 A.D.",
+   "reached": "black-screen",
+   "demos": {}
+  },
+  "iron-soldier-3": {
+   "name": "Iron Soldier 3",
+   "reached": "black-screen",
+   "demos": {}
+  },
+  "killminds": {
+   "name": "KillMinds",
+   "reached": "title",
+   "demos": {}
+  },
+  "merlin-racing": {
+   "name": "Merlin Racing",
+   "reached": "demo-buggy",
+   "demos": {
+    "track 1": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "track 2": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "track 3": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": false
+    }
+   }
+  },
+  "next-tetris-toshiba-sampler": {
+   "name": "The Next Tetris (Toshiba sampler 11-1-2000)",
+   "reached": "black-screen",
+   "demos": {}
+  },
+  "nuon-boot-loader": {
+   "name": "NUON Boot Loader",
+   "reached": "boots",
+   "demos": {}
+  },
+  "nuon-homebrew-disk": {
+   "name": "NUON Homebrew Disk",
+   "reached": "title",
+   "demos": {}
+  },
+  "nuon-synth-jukebox-v2": {
+   "name": "NUON Synth Jukebox (v2.0)",
+   "reached": "not-loading",
+   "demos": {}
+  },
+  "nuon-synth-jukebox": {
+   "name": "NUON Synth Jukebox",
+   "reached": "not-loading",
+   "demos": {}
+  },
+  "pac-man": {
+   "name": "Pac-Man",
+   "reached": "title",
+   "demos": {}
+  },
+  "samegame-colors": {
+   "name": "SameGame - Colors",
+   "reached": "game-loop",
+   "demos": {
+    "demo 1": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "demo 2": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "demo 3": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
+  },
+  "samegame-shapes": {
+   "name": "SameGame - Shapes",
+   "reached": "game-loop",
+   "demos": {
+    "demo 1": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "demo 2": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
+  },
+  "sheshells-sea-adventure": {
+   "name": "Sheshell's Sea Adventure",
+   "reached": "title",
+   "demos": {}
+  },
+  "snake": {
+   "name": "Snake",
+   "reached": "black-screen",
+   "demos": {}
+  },
+  "space-invaders-xl": {
+   "name": "Space Invaders XL",
+   "reached": "game-loop",
+   "demos": {
+    "loop 1": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 2": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 3": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 4": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 5": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
+  },
+  "tempest-3000": {
+   "name": "Tempest 3000",
+   "reached": "game-loop",
+   "demos": {
+    "loop 1": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 2": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 3": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 4": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 5": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 6": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 7": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 8": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "loop 9": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
+  },
+  "yaroze-classics": {
+   "name": "Yaroze Classics",
+   "reached": "black-screen",
+   "demos": {}
+  }
+ }
+}
