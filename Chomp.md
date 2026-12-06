@@ -12,8 +12,8 @@ Homebrew game.
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Title screen | – |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Title screen | – | – |
 
 Test spec: [tests/games/chomp.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/chomp.toml)

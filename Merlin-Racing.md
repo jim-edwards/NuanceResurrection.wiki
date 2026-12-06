@@ -16,17 +16,17 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 | Video | Demo | Frames (reference) | Length | Picture alike | Sound | Timing |
 |---|---|---|---|---|---|---|
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/merlin-racing/track-1.mp4"><img src="images/master-7879c6b/merlin-racing/track-1.png" width="240"></a> | track 1 | 1664–4975 | 0:55 | 100% | 1.00 | as the reference |
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/merlin-racing/track-2.mp4"><img src="images/master-7879c6b/merlin-racing/track-2.png" width="240"></a> | track 2 | 6198–10637 | 1:14 | 100% | 1.00 | as the reference |
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/merlin-racing/track-3.mp4"><img src="images/master-7879c6b/merlin-racing/track-3.png" width="240"></a> | track 3 ⚠️ | 11861–15460 | 1:00 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/merlin-racing/track-1.mp4"><img src="images/master-7879c6b/merlin-racing/track-1.png" width="240"></a> | track 1 | 1664–6101 | 1:14 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/merlin-racing/track-2.mp4"><img src="images/master-7879c6b/merlin-racing/track-2.png" width="240"></a> | track 2 | 7325–13302 | 1:40 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/merlin-racing/track-3.mp4"><img src="images/master-7879c6b/merlin-racing/track-3.png" width="240"></a> | track 3 ⚠️ | 14525–17165 | 0:44 | 100% | 1.00 | as the reference |
 
 - track 3: known issue: The race stops at 00.08.4 and the picture freezes (with the interpreter too, in another race)
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Demo loop buggy | 2 of 3 |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Demo loop buggy | 2 of 3 | – |
 
 ## Reports
 

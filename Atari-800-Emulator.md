@@ -12,8 +12,8 @@ An Atari 800 emulator for NUON.
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
 Test spec: [tests/games/atari-800-emulator.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/atari-800-emulator.toml)

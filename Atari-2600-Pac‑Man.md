@@ -12,8 +12,8 @@ Pac-Man for the Atari 2600, running in an Atari 2600 emulator for NUON.
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Title screen | – |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Title screen | – | – |
 
 Test spec: [tests/games/atari-2600-pac-man.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/atari-2600-pac-man.toml)

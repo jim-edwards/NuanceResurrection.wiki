@@ -12,8 +12,8 @@ Homebrew boot loader.
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
 Test spec: [tests/games/nuon-boot-loader.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/nuon-boot-loader.toml)

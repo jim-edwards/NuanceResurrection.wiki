@@ -8,9 +8,9 @@ The test run ended early: run ended with no report (exit code 2).
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Doesn't load | – |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Doesn't load | – | – |
 
 ## Known issue
 

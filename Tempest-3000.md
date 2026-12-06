@@ -28,9 +28,9 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Game loop | 9 of 9 |
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Game loop | 9 of 9 | – |
 
 ## Reports
 

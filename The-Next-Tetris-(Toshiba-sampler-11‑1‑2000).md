@@ -12,13 +12,9 @@ A Toshiba sampler disc with The Next Tetris.
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike |
-|---|---|---|---|
-| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – |
-
-## Reports
-
-- **an older version**, GameCompatibility.txt in the repository: The Next Tetris (the retail game): playable, very distorted music/speech.
+| Release | Tested on | Tested | Demo loops alike | Speed |
+|---|---|---|---|---|
+| [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – | – |
 
 ## Known issue
 

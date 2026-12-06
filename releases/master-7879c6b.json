@@ -335,6 +335,96 @@
    "name": "Yaroze Classics",
    "reached": "black-screen",
    "demos": {}
+  },
+  "bedazzled": {
+   "name": "Bedazzled",
+   "reached": "missing",
+   "demos": {}
+  },
+  "buckaroo-banzai": {
+   "name": "The Adventures of Buckaroo Banzai Across the 8th Dimension",
+   "reached": "missing",
+   "demos": {}
+  },
+  "dr-dolittle-2": {
+   "name": "Dr. Dolittle 2",
+   "reached": "missing",
+   "demos": {}
+  },
+  "freefall-3050ad-songbird": {
+   "name": "Freefall 3050 A.D. (Songbird reprint)",
+   "reached": "missing",
+   "demos": {}
+  },
+  "insta-death": {
+   "name": "Insta Death",
+   "reached": "missing",
+   "demos": {}
+  },
+  "interactive-sampler-spring-2000-vsda": {
+   "name": "Interactive Sampler (Spring 2000, VSDA Edition)",
+   "reached": "missing",
+   "demos": {}
+  },
+  "interactive-sampler-spring-2000": {
+   "name": "Interactive Sampler (Spring 2000)",
+   "reached": "missing",
+   "demos": {}
+  },
+  "interactive-sampler": {
+   "name": "Interactive Sampler",
+   "reached": "missing",
+   "demos": {}
+  },
+  "invs": {
+   "name": "Invs",
+   "reached": "missing",
+   "demos": {}
+  },
+  "iron-soldier-3-demo": {
+   "name": "Iron Soldier 3 demo",
+   "reached": "missing",
+   "demos": {}
+  },
+  "iron-soldier-3-songbird": {
+   "name": "Iron Soldier 3 (Songbird reprint)",
+   "reached": "missing",
+   "demos": {}
+  },
+  "katapila": {
+   "name": "Katapila",
+   "reached": "missing",
+   "demos": {}
+  },
+  "nuon-games-and-demos": {
+   "name": "NUON Games + Demos",
+   "reached": "missing",
+   "demos": {}
+  },
+  "phillyclassic-5-demo-disc": {
+   "name": "NUON-Dome PhillyClassic 5 Demo Disc",
+   "reached": "missing",
+   "demos": {}
+  },
+  "planet-of-the-apes": {
+   "name": "Planet of the Apes",
+   "reached": "missing",
+   "demos": {}
+  },
+  "ring-flyer": {
+   "name": "Ring Flyer",
+   "reached": "missing",
+   "demos": {}
+  },
+  "tempest-3000-songbird": {
+   "name": "Tempest 3000 (Songbird reprint)",
+   "reached": "missing",
+   "demos": {}
+  },
+  "the-next-tetris": {
+   "name": "The Next Tetris",
+   "reached": "missing",
+   "demos": {}
   }
  }
 }
