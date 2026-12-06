@@ -10,6 +10,12 @@ A player for Atari and Commodore 64 game music.
 |---|---|
 | <img src="images/master-7879c6b/atari-c64-video-game-music-player/boot.png" width="360"> | <img src="images/master-7879c6b/atari-c64-video-game-music-player/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Atari & C64 Video Game Music Player (Unknown) (Unl) | `NUON.CD`<br><small>No-Intro</small> | 4,550,196 | `05416a1e` | `9d20c49d8adf879ddb20922fc454d090` | `dd93177384162a84011eb2f440f3d76d3ecf1b02` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

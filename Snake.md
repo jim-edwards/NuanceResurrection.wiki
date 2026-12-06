@@ -10,6 +10,12 @@ Homebrew Snake.
 |---|---|
 | <img src="images/master-7879c6b/snake/boot.png" width="360"> | <img src="images/master-7879c6b/snake/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Snake (USA) (Unl) | `NUON.CD`<br><small>No-Intro</small> | 2,872,992 | `1e24f5ac` | `94d67dd5cc37c33987be1aecbebb2094` | `44f2b00a8cd52d1e4cc639298a45ac32fad331f9` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

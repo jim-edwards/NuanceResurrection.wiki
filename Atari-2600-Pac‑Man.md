@@ -10,6 +10,12 @@ Pac-Man for the Atari 2600, running in an Atari 2600 emulator for NUON.
 |---|---|
 | <img src="images/master-7879c6b/atari-2600-pac-man/boot.png" width="360"> | <img src="images/master-7879c6b/atari-2600-pac-man/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Atari 2600 Pac-Man (Unknown) (Unl) | `NUON.CD`<br><small>No-Intro</small> | 781,440 | `3410a714` | `7e289ad09cf30227b6c66369210c3563` | `c4f2d01c1d3ee18072867dc471622b21f0230e02` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

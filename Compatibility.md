@@ -6,7 +6,7 @@ Upstream master with the headless test runner and one x86-64 JIT fix it needs (r
 - **Tested** is how far the automated run got on its own, without anyone playing: it boots, shows its title screen, or plays its demo loops (**Game loop**; **Demo loop buggy** when one of them goes wrong). ⚠️ marks a game that got less far than its status says it should.
 - A game's page has its screenshots, its demo loops as videos with sound, its history and reports.
 
-Tested: Game loop 5, Demo loop buggy 1, Title screen 9, Boots 5, Black screen 7, Doesn't load 3, Not tested 18
+Tested: Game loop 5, Demo loop buggy 1, Title screen 9, Boots 5, Black screen 7, Doesn't load 3, Not tested 14
 
 ## Commercial games
 
@@ -16,15 +16,12 @@ Tested: Game loop 5, Demo loop buggy 1, Title screen 9, Boots 5, Black screen 7,
 | <img src="images/master-7879c6b/crayon-shin-chan-3/thumb.png" width="240"> | [Crayon Shin-chan 3 (Jjangguneun Monmallyeo 3)](Crayon-Shin%E2%80%91chan-3-%28Jjangguneun-Monmallyeo-3%29) | ⚪ Not rated | 🟡 Title screen |
 |  | [Crayon Shin-chan 3 (Re-signed)](Crayon-Shin%E2%80%91chan-3-%28Re%E2%80%91signed%29) | ⚪ Not rated | 🔴 Doesn't load |
 | <img src="images/master-7879c6b/freefall-3050ad/thumb.png" width="240"> | [Freefall 3050 A.D.](Freefall-3050-A.D.) | ⚪ Not rated | 🔴 Black screen |
-|  | [Freefall 3050 A.D. (Songbird reprint)](Freefall-3050-A.D.-%28Songbird-reprint%29) | ⚪ Not rated | ⚪ Not tested |
 | <img src="images/master-7879c6b/iron-soldier-3/thumb.png" width="240"> | [Iron Soldier 3](Iron-Soldier-3) | ⚪ Not rated | 🔴 Black screen |
-|  | [Iron Soldier 3 (Songbird reprint)](Iron-Soldier-3-%28Songbird-reprint%29) | ⚪ Not rated | ⚪ Not tested |
 | <img src="images/master-7879c6b/merlin-racing/thumb.png" width="240"> | [Merlin Racing](Merlin-Racing) | ⚪ Not rated | 🟠 Demo loop buggy |
 |  | [Ring Flyer](Ring-Flyer) | ⚪ Not rated | ⚪ Not tested |
 | <img src="images/master-7879c6b/space-invaders-xl/thumb.png" width="240"> | [Space Invaders XL](Space-Invaders-XL) | ⚪ Not rated | 🟡 Game loop |
 | <img src="images/master-7879c6b/tempest-3000/thumb.png" width="240"> | [Tempest 3000](Tempest-3000) | ⚪ Not rated | 🟡 Game loop |
-|  | [Tempest 3000 (Songbird reprint)](Tempest-3000-%28Songbird-reprint%29) | ⚪ Not rated | ⚪ Not tested |
-|  | [The Next Tetris](The-Next-Tetris) | ⚪ Not rated | ⚪ Not tested |
+| <img src="images/master-7879c6b/the-next-tetris/thumb.png" width="240"> | [The Next Tetris](The-Next-Tetris) | ⚪ Not rated | 🔴 Black screen |
 
 ## Homebrew, demos and tools
 
@@ -65,7 +62,6 @@ Tested: Game loop 5, Demo loop buggy 1, Title screen 9, Boots 5, Black screen 7,
 |  | [Iron Soldier 3 demo](Iron-Soldier-3-demo) | ⚪ Not rated | ⚪ Not tested |
 |  | [NUON Games + Demos](NUON-Games-%2B-Demos) | ⚪ Not rated | ⚪ Not tested |
 |  | [NUON-Dome PhillyClassic 5 Demo Disc](NUON%E2%80%91Dome-PhillyClassic-5-Demo-Disc) | ⚪ Not rated | ⚪ Not tested |
-| <img src="images/master-7879c6b/next-tetris-toshiba-sampler/thumb.png" width="240"> | [The Next Tetris (Toshiba sampler 11-1-2000)](The-Next-Tetris-%28Toshiba-sampler-11%E2%80%911%E2%80%912000%29) | ⚪ Not rated | 🔴 Black screen |
 
 ## NUON-enhanced DVD movies
 

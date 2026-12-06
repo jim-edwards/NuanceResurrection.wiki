@@ -10,6 +10,12 @@ Homebrew demo.
 |---|---|
 | <img src="images/master-7879c6b/ambient-monsters/boot.png" width="360"> | <img src="images/master-7879c6b/ambient-monsters/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Ambient Monsters (Unknown) (Unl) | `NUON.CD`<br><small>No-Intro</small> | 4,047,396 | `dd759d57` | `16809838a534aba3d0d748276bd5bcda` | `298c457442076e84d791556e55cfd9894befb262` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

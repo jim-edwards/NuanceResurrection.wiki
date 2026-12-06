@@ -4,6 +4,12 @@
 |---|---|
 | ⚪ Not rated | ⚪ Not tested |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Given away at PhillyClassic 5, 2004 | not dumped yet | | | | |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

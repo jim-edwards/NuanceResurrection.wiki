@@ -19,6 +19,12 @@ What the game plays by itself between showings of its title screen, recorded wit
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/ballistic/stage-mode-scores.mp4"><img src="images/master-7879c6b/ballistic/stage-mode-scores.png" width="240"></a> | Stage Mode scores | 1231–3149 | 0:32 | 100% | 1.00 | as the reference |
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/ballistic/panic-mode-scores.mp4"><img src="images/master-7879c6b/ballistic/panic-mode-scores.png" width="240"></a> | Panic Mode scores | 4052–5973 | 0:32 | 100% | 1.00 | as the reference |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Bundled with the Samsung Extiva DVD-N2000 | `Ballistic (USA, Europe).iso`<br><small>[Redump 53358](https://redump.info/disc/53358)</small> | 187,695,104 | `32bfe561` | `5a59c335feb5e8e32b03ef528e2408f5` | `dda2bee3eb418271abd3b032e80200980f7e7f74` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

@@ -26,6 +26,13 @@ What the game plays by itself between showings of its title screen, recorded wit
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/tempest-3000/loop-8.mp4"><img src="images/master-7879c6b/tempest-3000/loop-8.png" width="240"></a> | loop 8 | 27798–30506 | 0:45 | 100% | 1.00 | as the reference |
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/tempest-3000/loop-9.mp4"><img src="images/master-7879c6b/tempest-3000/loop-9.png" width="240"></a> | loop 9 | 32149–34752 | 0:43 | 100% | 1.00 | as the reference |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Original, Hasbro Interactive, serial 11101, barcode 8 08340 11101 7 | `Tempest 3000 (USA, Europe).iso`<br><small>[Redump 59884](https://redump.info/disc/59884)</small> | 743,440,384 | `d54d445a` | `2edceb559f903ce8b65519cfc697b82a` | `6afe029177b3c4afeeea294324bc2aaf0f624e48` |
+| Limited Edition reprint, Songbird Productions, with Atari, 2024<br><small>The same game data as the original.</small> | not dumped yet | | | | |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

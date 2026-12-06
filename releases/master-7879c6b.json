@@ -134,8 +134,8 @@
     }
    }
   },
-  "next-tetris-toshiba-sampler": {
-   "name": "The Next Tetris (Toshiba sampler 11-1-2000)",
+  "the-next-tetris": {
+   "name": "The Next Tetris",
    "reached": "black-screen",
    "demos": {}
   },
@@ -351,11 +351,6 @@
    "reached": "missing",
    "demos": {}
   },
-  "freefall-3050ad-songbird": {
-   "name": "Freefall 3050 A.D. (Songbird reprint)",
-   "reached": "missing",
-   "demos": {}
-  },
   "insta-death": {
    "name": "Insta Death",
    "reached": "missing",
@@ -386,11 +381,6 @@
    "reached": "missing",
    "demos": {}
   },
-  "iron-soldier-3-songbird": {
-   "name": "Iron Soldier 3 (Songbird reprint)",
-   "reached": "missing",
-   "demos": {}
-  },
   "katapila": {
    "name": "Katapila",
    "reached": "missing",
@@ -413,16 +403,6 @@
   },
   "ring-flyer": {
    "name": "Ring Flyer",
-   "reached": "missing",
-   "demos": {}
-  },
-  "tempest-3000-songbird": {
-   "name": "Tempest 3000 (Songbird reprint)",
-   "reached": "missing",
-   "demos": {}
-  },
-  "the-next-tetris": {
-   "name": "The Next Tetris",
    "reached": "missing",
    "demos": {}
   }

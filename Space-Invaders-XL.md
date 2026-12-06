@@ -22,6 +22,12 @@ What the game plays by itself between showings of its title screen, recorded wit
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/space-invaders-xl/loop-4.mp4"><img src="images/master-7879c6b/space-invaders-xl/loop-4.png" width="240"></a> | loop 4 | 20033–25136 | 1:25 | 100% | 1.00 | as the reference |
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/space-invaders-xl/loop-5.mp4"><img src="images/master-7879c6b/space-invaders-xl/loop-5.png" width="240"></a> | loop 5 | 26026–30432 | 1:13 | 100% | 1.00 | as the reference |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Original, serial 11109, barcode 8 08340 11109 3<br><small>Also titled Space Invaders XL Special Edition.</small> | `Space Invaders XL (USA).iso`<br><small>[Redump 93562](https://redump.info/disc/93562)</small> | 308,281,344 | `d0e3da75` | `56238b7013437e4c31bcaa27c17e8c2a` | `aabb131cd0700581405d685721961283bec7b6a7` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

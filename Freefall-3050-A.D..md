@@ -10,6 +10,14 @@ Freefall 3050 A.D.
 |---|---|
 | <img src="images/master-7879c6b/freefall-3050ad/boot.png" width="360"> | <img src="images/master-7879c6b/freefall-3050ad/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Original, serial 11102, barcode 8 08340 11102 4 | `Freefall 3050 A.D. (USA, Europe).iso`<br><small>[Redump 59883](https://redump.info/disc/59883)</small> | 1,149,239,296 | `72ccddd3` | `cea1427e00e2acbf7ff2dc2229f28973` | `d7a62e44edcffe0f32c684c8f7b270e0a5f3f24b` |
+| Limited Edition and Signature Edition reprints, Songbird Productions, 2022<br><small>The same game data as the original.</small> | not dumped yet | | | | |
+| Replacement disc, Songbird Productions, 2024<br><small>Free replacement for the reprint, which didn't work on the Toshiba SD2300.</small> | not dumped yet | | | | |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

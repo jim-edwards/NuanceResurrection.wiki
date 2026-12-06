@@ -18,6 +18,12 @@ What the game plays by itself between showings of its title screen, recorded wit
 |---|---|---|---|---|---|---|
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/crayon-shin-chan-3/intro.mp4"><img src="images/master-7879c6b/crayon-shin-chan-3/intro.png" width="240"></a> | intro | 275–6071 | 1:37 | 100% | 1.00 | as the reference |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Bundled with the Samsung DVD-N591 (Korea) | `Jjangguneun Monmallyeo 3 - Doraon Jjanggu (Korea).iso`<br><small>[Redump 109604](https://redump.info/disc/109604)</small> | 2,925,527,040 | `90a28014` | `0d763182236b9b2340105273f11cb389` | `164b3b193f5b1b30b3d18b6bca7554a38721f6cd` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

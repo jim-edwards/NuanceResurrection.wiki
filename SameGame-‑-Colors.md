@@ -20,6 +20,12 @@ What the game plays by itself between showings of its title screen, recorded wit
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-colors/demo-2.mp4"><img src="images/master-7879c6b/samegame-colors/demo-2.png" width="240"></a> | demo 2 | 20381–26340 | 1:39 | 100% | 1.00 | as the reference |
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-colors/demo-3.mp4"><img src="images/master-7879c6b/samegame-colors/demo-3.png" width="240"></a> | demo 3 | 26617–32046 | 1:30 | 100% | 1.00 | as the reference |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| SameGame - Colors (USA) | `NUON.CD`<br><small>No-Intro</small> | 1,364,464 | `d733a71b` | `03c3f6dbe5653960c643c6e90fc9e8b6` | `0f641497551d0f1a497ff3f53da8c2c258652100` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

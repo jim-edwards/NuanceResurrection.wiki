@@ -10,6 +10,13 @@ Doom for NUON, the Aries 3 version.
 |---|---|
 | <img src="images/master-7879c6b/doom-aries-3/boot.png" width="360"> | <img src="images/master-7879c6b/doom-aries-3/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Doom (Unknown) (Aries 3) (Unl) | `doom1.wad`<br><small>No-Intro</small> | 4,196,020 | `331ebf07` | `5f4eb849b1af12887dec04a2a12e5e62` | `c6612ac5a8ac2e2a1d707f9b2869af820efb7c50` |
+|  | `NUON.CD`<br><small>No-Intro</small> | 695,784 | `09004141` | `cd5e48419d95869ab7eaa769e1291a35` | `e62af18fe070f812a10b8361f3b85d08feca05d9` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

@@ -10,6 +10,12 @@ An Atari 800 emulator for NUON.
 |---|---|
 | <img src="images/master-7879c6b/atari-800-emulator/boot.png" width="360"> | <img src="images/master-7879c6b/atari-800-emulator/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Atari 800 Emulator (Unknown) (Unl) | `NUON.CD`<br><small>No-Intro</small> | 690,540 | `6ae35cbc` | `f845263e314d852e4ef1dd8f5ef8328b` | `f3ed8258f276e6b355b426d7d767c4861e482cbd` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

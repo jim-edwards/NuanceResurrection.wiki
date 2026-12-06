@@ -6,6 +6,12 @@ Music jukebox.
 
 The test run ended early: run ended with no report (exit code 2).
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| NUON Synth Jukebox (USA) (Unl) | `NUON.CD.1`<br><small>No-Intro</small> | 2,716,048 | `0a0248c9` | `a992e26fa1e6e2058ad41b3b27178aca` | `a208e279d9fac7c4e1d404d2d51b9ea5a87ae099` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

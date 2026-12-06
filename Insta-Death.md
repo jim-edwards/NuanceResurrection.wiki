@@ -4,6 +4,12 @@ gwald's port of Noel Rojas Oliveras' Net Yaroze game, with DragonShadow's Yaroze
 |---|---|
 | ⚪ Not rated | ⚪ Not tested |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Free download on itch.io, 2024 | not dumped yet | | | | |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

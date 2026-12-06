@@ -10,6 +10,12 @@ Pac-Man for NUON.
 |---|---|
 | <img src="images/master-7879c6b/pac-man/boot.png" width="360"> | <img src="images/master-7879c6b/pac-man/title.png" width="360"> |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Pac-Man (USA) (Unl) | `NUON.CD`<br><small>No-Intro</small> | 1,204,548 | `ada26838` | `86d2b4e3f6597784a0b4948fd9605857` | `acf3720b69453387182b16f812658933f514de4e` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

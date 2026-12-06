@@ -4,6 +4,12 @@ A demo disc of Iron Soldier 3.
 |---|---|
 | ⚪ Not rated | ⚪ Not tested |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Demo disc | not dumped yet | | | | |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

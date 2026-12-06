@@ -22,6 +22,12 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 - track 3: known issue: The race stops at 00.08.4 and the picture freezes (with the interpreter too, in another race)
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| Original, serial 11103, barcode 8 08340 11103 1 | `Merlin Racing (USA, Europe).iso`<br><small>[Redump 59882](https://redump.info/disc/59882)</small> | 517,996,544 | `ca87fe8b` | `f8da1c4e727938b7675be5e843af7d09` | `a225cb4c09065dfb27a8ac94642b2f15c6233221` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

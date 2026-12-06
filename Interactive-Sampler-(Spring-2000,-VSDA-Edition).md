@@ -4,6 +4,12 @@ VM Labs' NUON demo disc, VSDA edition. (2000)
 |---|---|
 | ⚪ Not rated | ⚪ Not tested |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| VSDA Edition | not dumped yet | | | | |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |

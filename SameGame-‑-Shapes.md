@@ -19,6 +19,12 @@ What the game plays by itself between showings of its title screen, recorded wit
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-shapes/demo-1.mp4"><img src="images/master-7879c6b/samegame-shapes/demo-1.png" width="240"></a> | demo 1 | 14522–20920 | 1:47 | 100% | 1.00 | as the reference |
 | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-shapes/demo-2.mp4"><img src="images/master-7879c6b/samegame-shapes/demo-2.png" width="240"></a> | demo 2 | 21254–28822 | 2:06 | 100% | 1.00 | as the reference |
 
+## Releases and disc images
+
+| Release | File | Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|---|
+| SameGame - Shapes (USA) | `NUON.CD`<br><small>No-Intro</small> | 1,501,680 | `c29fdccd` | `1c85eb7b82758c80e8506e54791274db` | `c3fe7404f47538f174892e6f2c591e48722f1ae8` |
+
 ## History
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
