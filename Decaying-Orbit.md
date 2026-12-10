@@ -1,14 +1,14 @@
 Homebrew game. (DragonShadow Industries)
 
-| Status | Tested in master 7879c6b |
+| Status | Tested in dvd-harness 2fd6d8a |
 |---|---|
 | ⚪ Not rated | 🟠 Boots |
 
-## Screenshots (master 7879c6b)
+## Screenshots (dvd-harness 2fd6d8a)
 
 | boot, 0:10 | title, 0:30 |
 |---|---|
-| <img src="images/master-7879c6b/decaying-orbit/boot.png" width="360"> | <img src="images/master-7879c6b/decaying-orbit/title.png" width="360"> |
+| <img src="images/dvd-harness-2fd6d8a/decaying-orbit/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/decaying-orbit/title.png" width="360"> |
 
 ## Releases and disc images
 
@@ -20,10 +20,11 @@ Homebrew game. (DragonShadow Industries)
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
 ## Reports
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/decaying-orbit.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/decaying-orbit.toml)
+Test spec: [tests/games/decaying-orbit.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/decaying-orbit.toml)

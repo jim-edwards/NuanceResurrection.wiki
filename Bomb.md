@@ -1,14 +1,14 @@
 Homebrew game. (Andreas Binner)
 
-| Status | Tested in master 7879c6b |
+| Status | Tested in dvd-harness 2fd6d8a |
 |---|---|
 | ⚪ Not rated | 🟡 Title screen |
 
-## Screenshots (master 7879c6b)
+## Screenshots (dvd-harness 2fd6d8a)
 
 | boot, 0:10 | title, 0:30 |
 |---|---|
-| <img src="images/master-7879c6b/bomb/boot.png" width="360"> | <img src="images/master-7879c6b/bomb/title.png" width="360"> |
+| <img src="images/dvd-harness-2fd6d8a/bomb/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/bomb/title.png" width="360"> |
 
 ## Releases and disc images
 
@@ -25,10 +25,11 @@ Homebrew game. (Andreas Binner)
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟡 Title screen | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Title screen | – | – |
 
 ## Reports
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/bomb.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/bomb.toml)
+Test spec: [tests/games/bomb.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/bomb.toml)

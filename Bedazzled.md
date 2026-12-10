@@ -1,6 +1,6 @@
 20th Century Fox, the 2000 film. The first NUON-enhanced DVD.
 
-| Status | Tested in master 7879c6b |
+| Status | Tested in dvd-harness 2fd6d8a |
 |---|---|
 | ⚪ Not rated | ⚪ Not tested |
 
@@ -12,8 +12,9 @@
 
 ## History
 
-| Release | Tested on | Tested | Demo loops alike | Speed |
+| Release | Tested on | Tested | Features alike | Speed |
 |---|---|---|---|---|
+| [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | ⚪ Not tested | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | ⚪ Not tested | – | – |
 
-Test spec: [tests/games/bedazzled.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/bedazzled.toml)
+Test spec: [tests/games/bedazzled.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/bedazzled.toml)

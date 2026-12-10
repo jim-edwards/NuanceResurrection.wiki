@@ -1,14 +1,14 @@
 SameGame, the tile-clearing puzzle, with coloured tiles.
 
-| Status | Tested in master 7879c6b |
+| Status | Tested in dvd-harness 2fd6d8a |
 |---|---|
 | ⚪ Not rated | 🟡 Game loop |
 
-## Screenshots (master 7879c6b)
+## Screenshots (dvd-harness 2fd6d8a)
 
 | boot, 0:10 | title, 0:30 | demo loop (1 of 3) ▶ |
 |---|---|---|
-| <img src="images/master-7879c6b/samegame-colors/boot.png" width="360"> | <img src="images/master-7879c6b/samegame-colors/title.png" width="360"> | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-colors/demo-1.mp4"><img src="images/master-7879c6b/samegame-colors/demo-1.png" width="360"></a> |
+| <img src="images/dvd-harness-2fd6d8a/samegame-colors/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/samegame-colors/title.png" width="360"> | <a href="https://jim-edwards.github.io/NuanceResurrection/dvd-harness-2fd6d8a/samegame-colors/demo-1.mp4"><img src="images/dvd-harness-2fd6d8a/samegame-colors/demo-1.png" width="360"></a> |
 
 ## Demo loops
 
@@ -16,9 +16,9 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 | Video | Demo | Frames (reference) | Length | Picture alike | Sound | Timing |
 |---|---|---|---|---|---|---|
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-colors/demo-1.mp4"><img src="images/master-7879c6b/samegame-colors/demo-1.png" width="240"></a> | demo 1 | 14462–20104 | 1:34 | 100% | 1.00 | as the reference |
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-colors/demo-2.mp4"><img src="images/master-7879c6b/samegame-colors/demo-2.png" width="240"></a> | demo 2 | 20381–26340 | 1:39 | 100% | 1.00 | as the reference |
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/samegame-colors/demo-3.mp4"><img src="images/master-7879c6b/samegame-colors/demo-3.png" width="240"></a> | demo 3 | 26617–32046 | 1:30 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/dvd-harness-2fd6d8a/samegame-colors/demo-1.mp4"><img src="images/dvd-harness-2fd6d8a/samegame-colors/demo-1.png" width="240"></a> | demo 1 | 14462–20104 | 1:34 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/dvd-harness-2fd6d8a/samegame-colors/demo-2.mp4"><img src="images/dvd-harness-2fd6d8a/samegame-colors/demo-2.png" width="240"></a> | demo 2 | 20381–26340 | 1:39 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/dvd-harness-2fd6d8a/samegame-colors/demo-3.mp4"><img src="images/dvd-harness-2fd6d8a/samegame-colors/demo-3.png" width="240"></a> | demo 3 | 26617–32046 | 1:30 | 100% | 1.00 | as the reference |
 
 ## Releases and disc images
 
@@ -30,10 +30,11 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟡 Game loop | 3 of 3 | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Game loop | 3 of 3 | – |
 
 ## Reports
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/samegame-colors.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/samegame-colors.toml)
+Test spec: [tests/games/samegame-colors.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/samegame-colors.toml)

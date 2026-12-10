@@ -1,14 +1,14 @@
 Game based on the Crayon Shin-chan series.
 
-| Status | Tested in master 7879c6b |
+| Status | Tested in dvd-harness 2fd6d8a |
 |---|---|
 | ⚪ Not rated | 🟡 Title screen |
 
-## Screenshots (master 7879c6b)
+## Screenshots (dvd-harness 2fd6d8a)
 
 | boot, 0:10 | title, 2:00 | demo loop ▶ |
 |---|---|---|
-| <img src="images/master-7879c6b/crayon-shin-chan-3/boot.png" width="360"> | <img src="images/master-7879c6b/crayon-shin-chan-3/title.png" width="360"> | <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/crayon-shin-chan-3/intro.mp4"><img src="images/master-7879c6b/crayon-shin-chan-3/intro.png" width="360"></a> |
+| <img src="images/dvd-harness-2fd6d8a/crayon-shin-chan-3/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/crayon-shin-chan-3/title.png" width="360"> | <a href="https://jim-edwards.github.io/NuanceResurrection/dvd-harness-2fd6d8a/crayon-shin-chan-3/intro.mp4"><img src="images/dvd-harness-2fd6d8a/crayon-shin-chan-3/intro.png" width="360"></a> |
 
 ## Demo loops
 
@@ -16,7 +16,7 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 | Video | Demo | Frames (reference) | Length | Picture alike | Sound | Timing |
 |---|---|---|---|---|---|---|
-| <a href="https://jim-edwards.github.io/NuanceResurrection/master-7879c6b/crayon-shin-chan-3/intro.mp4"><img src="images/master-7879c6b/crayon-shin-chan-3/intro.png" width="240"></a> | intro | 275–6071 | 1:37 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/dvd-harness-2fd6d8a/crayon-shin-chan-3/intro.mp4"><img src="images/dvd-harness-2fd6d8a/crayon-shin-chan-3/intro.png" width="240"></a> | intro | 275–6071 | 1:37 | 96% | 0.91 | as the reference |
 
 ## Releases and disc images
 
@@ -28,10 +28,11 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟡 Title screen | 1 of 1 | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟡 Title screen | 1 of 1 | – |
 
 ## Reports
 
 - **an older version**, GameCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/crayon-shin-chan-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/harness-report/tests/games/crayon-shin-chan-3.toml)
+Test spec: [tests/games/crayon-shin-chan-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/crayon-shin-chan-3.toml)
