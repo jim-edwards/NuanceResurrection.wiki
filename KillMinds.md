@@ -29,4 +29,4 @@ Homebrew game.
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/killminds.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/killminds.toml)
+Test spec: [tests/games/killminds.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/killminds.toml)

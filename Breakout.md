@@ -28,4 +28,4 @@ Homebrew Breakout.
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/breakout.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/breakout.toml)
+Test spec: [tests/games/breakout.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/breakout.toml)

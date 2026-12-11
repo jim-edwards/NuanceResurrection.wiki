@@ -1,4 +1,4 @@
-Homebrew collection.
+Net Yaroze games for NUON behind a menu, among them BreakDown by Chris Wallace.
 
 | Status | Tested in master 9fed8b2 |
 |---|---|
@@ -28,5 +28,6 @@ Homebrew collection.
 ## Reports
 
 - **an older version**, DemoCompatibility.txt in the repository: "Crashes".
+- **master 9fed8b2**, Test harness: Shows its menu of Net Yaroze games.
 
-Test spec: [tests/games/yaroze-classics.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/yaroze-classics.toml)
+Test spec: [tests/games/yaroze-classics.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/yaroze-classics.toml)

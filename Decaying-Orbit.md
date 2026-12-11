@@ -1,8 +1,8 @@
-Homebrew game. (DragonShadow Industries)
+DragonShadow Industries' homebrew space game. (DragonShadow Industries)
 
 | Status | Tested in master 9fed8b2 |
 |---|---|
-| ⚪ Not rated | 🟠 Boots |
+| ⚪ Not rated | 🟡 Title screen |
 
 ## Screenshots (master 9fed8b2)
 
@@ -20,7 +20,7 @@ Homebrew game. (DragonShadow Industries)
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
-| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟠 Boots | – | – |
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟡 Title screen | – | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
@@ -28,4 +28,4 @@ Homebrew game. (DragonShadow Industries)
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/decaying-orbit.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/decaying-orbit.toml)
+Test spec: [tests/games/decaying-orbit.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/decaying-orbit.toml)

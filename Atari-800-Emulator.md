@@ -24,4 +24,8 @@ An Atari 800 emulator for NUON.
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
-Test spec: [tests/games/atari-800-emulator.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/atari-800-emulator.toml)
+## Reports
+
+- **master 9fed8b2**, Test harness: Shows the Atari's blue screen for a moment, then REMOVE CARTRIDGE, and stays there.
+
+Test spec: [tests/games/atari-800-emulator.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/atari-800-emulator.toml)

@@ -24,4 +24,8 @@ A player for Atari and Commodore 64 game music.
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🔴 Black screen | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – | – |
 
-Test spec: [tests/games/atari-c64-video-game-music-player.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/atari-c64-video-game-music-player.toml)
+## Reports
+
+- **master 9fed8b2**, Test harness: Shows its track list.
+
+Test spec: [tests/games/atari-c64-video-game-music-player.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/atari-c64-video-game-music-player.toml)

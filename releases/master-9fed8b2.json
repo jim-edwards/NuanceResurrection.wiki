@@ -1,7 +1,7 @@
 {
  "release": "master 9fed8b2",
  "slug": "master-9fed8b2",
- "commit": "70b67a33aedd9421e51b4717c53c641068703003",
+ "commit": "a6ed0401e5803b56896943bc242079733c5d10e6",
  "date": "2026-12-10",
  "games": {
   "ambient-monsters": {
@@ -132,7 +132,7 @@
   },
   "decaying-orbit": {
    "name": "Decaying Orbit",
-   "reached": "boots",
+   "reached": "title",
    "demos": {}
   },
   "doom-aries-3": {
@@ -188,7 +188,7 @@
   },
   "freefall-3050ad": {
    "name": "Freefall 3050 A.D.",
-   "reached": "boots",
+   "reached": "in-game",
    "demos": {}
   },
   "insta-death": {
@@ -223,8 +223,30 @@
   },
   "iron-soldier-3": {
    "name": "Iron Soldier 3",
-   "reached": "boots",
-   "demos": {}
+   "reached": "game-loop",
+   "demos": {
+    "intro film": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "city mission": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "snow mission": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
   },
   "katapila": {
    "name": "Katapila",
@@ -265,7 +287,7 @@
   },
   "nuon-boot-loader": {
    "name": "NUON Boot Loader",
-   "reached": "boots",
+   "reached": "title",
    "demos": {}
   },
   "nuon-games-and-demos": {

@@ -1,4 +1,4 @@
-How each game does in **master 9fed8b2**, built from [`70b67a3`](https://github.com/jim-edwards/NuanceResurrection/commit/70b67a33aedd9421e51b4717c53c641068703003) and tested on 2026-12-10.
+How each game does in **master 9fed8b2**, built from [`a6ed040`](https://github.com/jim-edwards/NuanceResurrection/commit/a6ed0401e5803b56896943bc242079733c5d10e6) and tested on 2026-12-10.
 
 Upstream master 9fed8b2, with every pull request merged so far for 0.6.8 (among them the DVD player, MemAlloc from system RAM and libSYNTH audio), and the test harness. NUON-enhanced DVDs (the movies, the Interactive Sampler and The Next Tetris) play with a Samsung DVD-N501 firmware ROM supplied by the tester. The emulator was built from d878970; the later commits change only test specs and add the libretro test runner.
 
@@ -7,7 +7,7 @@ Upstream master 9fed8b2, with every pull request merged so far for 0.6.8 (among 
 - A game's page has its screenshots, its demo loops as videos with sound, its history and reports.
 - A NUON-enhanced movie plays with a DVD player's firmware (Samsung DVD-N501). **Tested** says whether it got to its DVD **Menu** or **Plays the film**; its page has its NUON features, worked by a script of remote control presses and recorded like demo loops.
 
-Tested: In-game 4, Game loop 6, Title screen 15, Boots 6, Doesn't load 3, Not tested 10
+Tested: In-game 5, Game loop 7, Title screen 17, Boots 2, Doesn't load 3, Not tested 10
 
 ## Commercial games
 
@@ -16,8 +16,8 @@ Tested: In-game 4, Game loop 6, Title screen 15, Boots 6, Doesn't load 3, Not te
 | <img src="images/master-9fed8b2/ballistic/thumb.png" width="240"> | [Ballistic](Ballistic) | ⚪ Not rated | 🟡 Game loop |  |
 | <img src="images/master-9fed8b2/crayon-shin-chan-3/thumb.png" width="240"> | [Crayon Shin-chan 3 (Jjangguneun Monmallyeo 3)](Crayon-Shin%E2%80%91chan-3-%28Jjangguneun-Monmallyeo-3%29) | ⚪ Not rated | 🟡 Title screen |  |
 |  | [Crayon Shin-chan 3 (Re-signed)](Crayon-Shin%E2%80%91chan-3-%28Re%E2%80%91signed%29) | ⚪ Not rated | 🔴 Doesn't load |  |
-| <img src="images/master-9fed8b2/freefall-3050ad/thumb.png" width="240"> | [Freefall 3050 A.D.](Freefall-3050-A.D.) | ⚪ Not rated | 🟠 Boots |  |
-| <img src="images/master-9fed8b2/iron-soldier-3/thumb.png" width="240"> | [Iron Soldier 3](Iron-Soldier-3) | ⚪ Not rated | 🟠 Boots |  |
+| <img src="images/master-9fed8b2/freefall-3050ad/thumb.png" width="240"> | [Freefall 3050 A.D.](Freefall-3050-A.D.) | ⚪ Not rated | 🟡 In-game | ▲ was Boots |
+| <img src="images/master-9fed8b2/iron-soldier-3/thumb.png" width="240"> | [Iron Soldier 3](Iron-Soldier-3) | ⚪ Not rated | 🟡 Game loop | ▲ was Boots |
 | <img src="images/master-9fed8b2/merlin-racing/thumb.png" width="240"> | [Merlin Racing](Merlin-Racing) | ⚪ Not rated | 🟡 Game loop | ▲ was Demo loop buggy |
 |  | [Ring Flyer](Ring-Flyer) | ⚪ Not rated | ⚪ Not tested |  |
 | <img src="images/master-9fed8b2/space-invaders-xl/thumb.png" width="240"> | [Space Invaders XL](Space-Invaders-XL) | ⚪ Not rated | 🟡 Game loop |  |
@@ -35,14 +35,14 @@ Tested: In-game 4, Game loop 6, Title screen 15, Boots 6, Doesn't load 3, Not te
 | <img src="images/master-9fed8b2/bomb/thumb.png" width="240"> | [Bomb](Bomb) | ⚪ Not rated | 🟡 Title screen |  |
 | <img src="images/master-9fed8b2/breakout/thumb.png" width="240"> | [Breakout](Breakout) | ⚪ Not rated | 🟡 Title screen |  |
 | <img src="images/master-9fed8b2/chomp/thumb.png" width="240"> | [Chomp](Chomp) | ⚪ Not rated | 🟡 Title screen |  |
-| <img src="images/master-9fed8b2/decaying-orbit/thumb.png" width="240"> | [Decaying Orbit](Decaying-Orbit) | ⚪ Not rated | 🟠 Boots |  |
+| <img src="images/master-9fed8b2/decaying-orbit/thumb.png" width="240"> | [Decaying Orbit](Decaying-Orbit) | ⚪ Not rated | 🟡 Title screen | ▲ was Boots |
 | <img src="images/master-9fed8b2/doom/thumb.png" width="240"> | [Doom](Doom) | ⚪ Not rated | 🟡 Title screen | ▲ was Boots |
 | <img src="images/master-9fed8b2/doom-aries-3/thumb.png" width="240"> | [Doom (Aries 3)](Doom-%28Aries-3%29) | ⚪ Not rated | 🟠 Boots |  |
 |  | [Insta Death](Insta-Death) | ⚪ Not rated | ⚪ Not tested |  |
 |  | [Invs](Invs) | ⚪ Not rated | ⚪ Not tested |  |
 |  | [Katapila](Katapila) | ⚪ Not rated | ⚪ Not tested |  |
 | <img src="images/master-9fed8b2/killminds/thumb.png" width="240"> | [KillMinds](KillMinds) | ⚪ Not rated | 🟡 Title screen |  |
-| <img src="images/master-9fed8b2/nuon-boot-loader/thumb.png" width="240"> | [NUON Boot Loader](NUON-Boot-Loader) | ⚪ Not rated | 🟠 Boots |  |
+| <img src="images/master-9fed8b2/nuon-boot-loader/thumb.png" width="240"> | [NUON Boot Loader](NUON-Boot-Loader) | ⚪ Not rated | 🟡 Title screen | ▲ was Boots |
 | <img src="images/master-9fed8b2/nuon-homebrew-disk/thumb.png" width="240"> | [NUON Homebrew Disk](NUON-Homebrew-Disk) | ⚪ Not rated | 🟡 Title screen |  |
 |  | [NUON Synth Jukebox](NUON-Synth-Jukebox) | ⚪ Not rated | 🔴 Doesn't load |  |
 |  | [NUON Synth Jukebox (v2.0)](NUON-Synth-Jukebox-%28v2.0%29) | ⚪ Not rated | 🔴 Doesn't load |  |

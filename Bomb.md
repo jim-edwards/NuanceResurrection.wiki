@@ -1,4 +1,4 @@
-Homebrew game. (Andreas Binner)
+Bomb!, a homebrew game by Andreas Binner. (Andreas Binner)
 
 | Status | Tested in master 9fed8b2 |
 |---|---|
@@ -33,4 +33,4 @@ Homebrew game. (Andreas Binner)
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/bomb.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/bomb.toml)
+Test spec: [tests/games/bomb.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/bomb.toml)

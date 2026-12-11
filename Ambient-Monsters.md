@@ -1,4 +1,4 @@
-Homebrew demo.
+Homebrew demo: 3D monsters in an underwater scene.
 
 | Status | Tested in master 9fed8b2 |
 |---|---|
@@ -27,5 +27,6 @@ Homebrew demo.
 ## Reports
 
 - **an older version**, DemoCompatibility.txt in the repository: Hangs.
+- **master 9fed8b2**, Test harness: Shows its underwater scene with the monsters.
 
-Test spec: [tests/games/ambient-monsters.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/ambient-monsters.toml)
+Test spec: [tests/games/ambient-monsters.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/ambient-monsters.toml)

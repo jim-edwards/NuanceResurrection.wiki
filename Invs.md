@@ -18,4 +18,4 @@ On the NUON Homebrew Disk (INVS.COF).
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | ⚪ Not tested | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | ⚪ Not tested | – | – |
 
-Test spec: [tests/games/invs.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/invs.toml)
+Test spec: [tests/games/invs.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/invs.toml)

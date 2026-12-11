@@ -36,4 +36,4 @@ What the disc's NUON program shows when the test's script works it with the remo
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟡 Plays the film | 5 of 5 | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | ⚪ Not tested | – | – |
 
-Test spec: [tests/games/dr-dolittle-2.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/dr-dolittle-2.toml)
+Test spec: [tests/games/dr-dolittle-2.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/dr-dolittle-2.toml)

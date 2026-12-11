@@ -31,6 +31,6 @@ Doom for NUON, the Aries 3 version.
 
 ## Known issue
 
-Stays on 'running doom...' for 60 s, though DemoCompatibility.txt says close to perfect
+Stays on 'running doom...' (3 minutes tried), though DemoCompatibility.txt says close to perfect; the other Doom plays
 
-Test spec: [tests/games/doom-aries-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/doom-aries-3.toml)
+Test spec: [tests/games/doom-aries-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/doom-aries-3.toml)

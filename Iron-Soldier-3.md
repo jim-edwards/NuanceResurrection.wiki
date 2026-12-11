@@ -1,14 +1,24 @@
-Mech combat game.
+Mech combat game by Eclipse Software Design, whose logo opens its intro film.
 
 | Status | Tested in master 9fed8b2 |
 |---|---|
-| ⚪ Not rated | 🟠 Boots |
+| ⚪ Not rated | 🟡 Game loop |
 
 ## Screenshots (master 9fed8b2)
 
-| boot, 0:10 | title, 0:30 |
-|---|---|
-| <img src="images/master-9fed8b2/iron-soldier-3/boot.png" width="360"> | <img src="images/master-9fed8b2/iron-soldier-3/title.png" width="360"> |
+| boot, 0:10 | film, 1:20 | title, 8:20 | demo loop (1 of 3) ▶ |
+|---|---|---|---|
+| <img src="images/master-9fed8b2/iron-soldier-3/boot.png" width="360"> | <img src="images/master-9fed8b2/iron-soldier-3/film.png" width="360"> | <img src="images/master-9fed8b2/iron-soldier-3/title.png" width="360"> | <a href="https://jim-edwards.github.io/NuanceResurrection/master-9fed8b2/iron-soldier-3/intro-film.mp4"><img src="images/master-9fed8b2/iron-soldier-3/intro-film.png" width="360"></a> |
+
+## Demo loops
+
+What the game plays by itself between showings of its title screen, recorded with sound (click a still for the video) and compared with the reference recording: how many frames look alike, and how closely the loudness of the sound follows the reference's (1 = the same).
+
+| Video | Demo | Frames (reference) | Length | Picture alike | Sound | Timing |
+|---|---|---|---|---|---|---|
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-9fed8b2/iron-soldier-3/intro-film.mp4"><img src="images/master-9fed8b2/iron-soldier-3/intro-film.png" width="240"></a> | intro film | 300–27610 | 7:35 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-9fed8b2/iron-soldier-3/city-mission.mp4"><img src="images/master-9fed8b2/iron-soldier-3/city-mission.png" width="240"></a> | city mission | 33033–43429 | 2:53 | 100% | 1.00 | as the reference |
+| <a href="https://jim-edwards.github.io/NuanceResurrection/master-9fed8b2/iron-soldier-3/snow-mission.mp4"><img src="images/master-9fed8b2/iron-soldier-3/snow-mission.png" width="240"></a> | snow mission | 48607–61545 | 3:36 | 100% | 1.00 | as the reference |
 
 ## Releases and disc images
 
@@ -22,16 +32,13 @@ Mech combat game.
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
-| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟠 Boots | – | – |
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟡 Game loop | 3 of 3 | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – | – |
 
 ## Reports
 
 - **an older version**, GameCompatibility.txt in the repository: Unplayable. Will require MPEG playback, and proper reloading of code, etc.
+- **master 9fed8b2**, Test harness: Plays its intro film, shows its title menu, and plays both demo missions.
 
-## Known issue
-
-Needs MPEG playback (GameCompatibility.txt)
-
-Test spec: [tests/games/iron-soldier-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/iron-soldier-3.toml)
+Test spec: [tests/games/iron-soldier-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/iron-soldier-3.toml)

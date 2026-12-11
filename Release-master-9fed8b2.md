@@ -1,4 +1,4 @@
-Built from [`70b67a3`](https://github.com/jim-edwards/NuanceResurrection/commit/70b67a33aedd9421e51b4717c53c641068703003), tested on 2026-12-10. [All games](Compatibility)
+Built from [`a6ed040`](https://github.com/jim-edwards/NuanceResurrection/commit/a6ed0401e5803b56896943bc242079733c5d10e6), tested on 2026-12-10. [All games](Compatibility)
 
 Upstream master 9fed8b2, with every pull request merged so far for 0.6.8 (among them the DVD player, MemAlloc from system RAM and libSYNTH audio), and the test harness. NUON-enhanced DVDs (the movies, the Interactive Sampler and The Next Tetris) play with a Samsung DVD-N501 firmware ROM supplied by the tester. The emulator was built from d878970; the later commits change only test specs and add the libretro test runner.
 
@@ -8,9 +8,13 @@ Compared with **dvd-harness 2fd6d8a** (2026-12-10).
 |---|---|---|
 | [Ambient Monsters](Ambient-Monsters) | 🔴 Black screen | 🟡 Title screen |
 | [Atari & C64 Video Game Music Player](Atari-%26-C64-Video-Game-Music-Player) | 🔴 Black screen | 🟡 Title screen |
+| [Decaying Orbit](Decaying-Orbit) | 🟠 Boots | 🟡 Title screen |
 | [Doom](Doom) | 🟠 Boots | 🟡 Title screen |
+| [Freefall 3050 A.D.](Freefall-3050-A.D.) | 🟠 Boots | 🟡 In-game |
 | [Interactive Sampler](Interactive-Sampler) | ⚪ Not tested | 🟡 In-game |
+| [Iron Soldier 3](Iron-Soldier-3) | 🟠 Boots | 🟡 Game loop |
 | [Merlin Racing](Merlin-Racing) | 🟠 Demo loop buggy | 🟡 Game loop |
+| [NUON Boot Loader](NUON-Boot-Loader) | 🟠 Boots | 🟡 Title screen |
 | [NUON Games + Demos](NUON-Games-%2B-Demos) | ⚪ Not tested | 🟡 In-game |
 | [Snake](Snake) | 🔴 Black screen | 🟡 Title screen |
 | [The Next Tetris](The-Next-Tetris) | 🔴 Black screen | 🟡 Title screen |
@@ -30,6 +34,9 @@ Each demo loop and each NUON feature of a movie is recorded and compared with th
 | [Dr. Dolittle 2](Dr.-Dolittle-2) | Gamma Zoom | 100% | 1.00 | as the reference |
 | [Dr. Dolittle 2](Dr.-Dolittle-2) | Hyper Slides | 100% | 1.00 | as the reference |
 | [Dr. Dolittle 2](Dr.-Dolittle-2) | Film: DISPLAY and NUON menu | 100% | 1.00 | as the reference |
+| [Iron Soldier 3](Iron-Soldier-3) | intro film | 100% | 1.00 | as the reference |
+| [Iron Soldier 3](Iron-Soldier-3) | city mission | 100% | 1.00 | as the reference |
+| [Iron Soldier 3](Iron-Soldier-3) | snow mission | 100% | 1.00 | as the reference |
 | [Merlin Racing](Merlin-Racing) | track 1 | 100% | 1.00 | as the reference |
 | [Merlin Racing](Merlin-Racing) | track 2 | 100% | 1.00 | as the reference |
 | [Merlin Racing](Merlin-Racing) | track 3 | 100% | 1.00 | as the reference |

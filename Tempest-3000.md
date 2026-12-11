@@ -45,4 +45,4 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 - **an older version**, GameCompatibility.txt in the repository: Playable. (Hangs if dynamic compilation is enabled and MPE3PacketHack disabled, on entering level select.)
 
-Test spec: [tests/games/tempest-3000.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/tempest-3000.toml)
+Test spec: [tests/games/tempest-3000.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/tempest-3000.toml)
