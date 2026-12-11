@@ -1,6 +1,6 @@
 20th Century Fox, the 2001 film. (2001)
 
-| Status | Tested in dvd-harness 2fd6d8a |
+| Status | Tested in master 9fed8b2 |
 |---|---|
 | ⚪ Not rated | ⚪ Not tested |
 
@@ -17,7 +17,8 @@
 
 | Release | Tested on | Tested | Features alike | Speed |
 |---|---|---|---|---|
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | ⚪ Not tested | – | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | ⚪ Not tested | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | ⚪ Not tested | – | – |
 
-Test spec: [tests/games/planet-of-the-apes.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/planet-of-the-apes.toml)
+Test spec: [tests/games/planet-of-the-apes.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/planet-of-the-apes.toml)

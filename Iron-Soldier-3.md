@@ -1,14 +1,14 @@
 Mech combat game.
 
-| Status | Tested in dvd-harness 2fd6d8a |
+| Status | Tested in master 9fed8b2 |
 |---|---|
 | ⚪ Not rated | 🟠 Boots |
 
-## Screenshots (dvd-harness 2fd6d8a)
+## Screenshots (master 9fed8b2)
 
 | boot, 0:10 | title, 0:30 |
 |---|---|
-| <img src="images/dvd-harness-2fd6d8a/iron-soldier-3/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/iron-soldier-3/title.png" width="360"> |
+| <img src="images/master-9fed8b2/iron-soldier-3/boot.png" width="360"> | <img src="images/master-9fed8b2/iron-soldier-3/title.png" width="360"> |
 
 ## Releases and disc images
 
@@ -22,6 +22,7 @@ Mech combat game.
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟠 Boots | – | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – | – |
 
@@ -33,4 +34,4 @@ Mech combat game.
 
 Needs MPEG playback (GameCompatibility.txt)
 
-Test spec: [tests/games/iron-soldier-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/iron-soldier-3.toml)
+Test spec: [tests/games/iron-soldier-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/iron-soldier-3.toml)

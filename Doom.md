@@ -1,14 +1,14 @@
 Doom for NUON.
 
-| Status | Tested in dvd-harness 2fd6d8a |
+| Status | Tested in master 9fed8b2 |
 |---|---|
-| ⚪ Not rated | 🟠 Boots |
+| ⚪ Not rated | 🟡 Title screen |
 
-## Screenshots (dvd-harness 2fd6d8a)
+## Screenshots (master 9fed8b2)
 
-| boot, 0:10 | title, 0:30 |
-|---|---|
-| <img src="images/dvd-harness-2fd6d8a/doom/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/doom/title.png" width="360"> |
+| boot, 0:10 | title, 0:24 | demo, 0:30 |
+|---|---|---|
+| <img src="images/master-9fed8b2/doom/boot.png" width="360"> | <img src="images/master-9fed8b2/doom/title.png" width="360"> | <img src="images/master-9fed8b2/doom/demo.png" width="360"> |
 
 ## Releases and disc images
 
@@ -22,6 +22,7 @@ Doom for NUON.
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟡 Title screen | – | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
@@ -29,8 +30,4 @@ Doom for NUON.
 
 - **an older version**, DemoCompatibility.txt in the repository: Original: hangs.
 
-## Known issue
-
-Hangs (DemoCompatibility.txt)
-
-Test spec: [tests/games/doom.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/doom.toml)
+Test spec: [tests/games/doom.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/doom.toml)

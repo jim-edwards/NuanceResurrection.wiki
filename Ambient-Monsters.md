@@ -1,14 +1,14 @@
 Homebrew demo.
 
-| Status | Tested in dvd-harness 2fd6d8a |
+| Status | Tested in master 9fed8b2 |
 |---|---|
-| ⚪ Not rated | 🔴 Black screen |
+| ⚪ Not rated | 🟡 Title screen |
 
-## Screenshots (dvd-harness 2fd6d8a)
+## Screenshots (master 9fed8b2)
 
 | boot, 0:10 | title, 0:30 |
 |---|---|
-| <img src="images/dvd-harness-2fd6d8a/ambient-monsters/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/ambient-monsters/title.png" width="360"> |
+| <img src="images/master-9fed8b2/ambient-monsters/boot.png" width="360"> | <img src="images/master-9fed8b2/ambient-monsters/title.png" width="360"> |
 
 ## Releases and disc images
 
@@ -20,6 +20,7 @@ Homebrew demo.
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟡 Title screen | – | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🔴 Black screen | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – | – |
 
@@ -27,8 +28,4 @@ Homebrew demo.
 
 - **an older version**, DemoCompatibility.txt in the repository: Hangs.
 
-## Known issue
-
-Hangs (DemoCompatibility.txt)
-
-Test spec: [tests/games/ambient-monsters.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/ambient-monsters.toml)
+Test spec: [tests/games/ambient-monsters.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/ambient-monsters.toml)

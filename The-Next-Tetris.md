@@ -1,14 +1,14 @@
 Only available with Toshiba players: bundled with the SD-2300, or by mail for sending its registration card back. A NUON and DVD-Video disc, with demos of Merlin Racing and Tempest 3000 and NUON videos too. Its volume label is Toshiba Sampler 11-1-2000, the name it also goes by.
 
-| Status | Tested in dvd-harness 2fd6d8a |
+| Status | Tested in master 9fed8b2 |
 |---|---|
-| ⚪ Not rated | 🔴 Black screen |
+| ⚪ Not rated | 🟡 Title screen |
 
-## Screenshots (dvd-harness 2fd6d8a)
+## Screenshots (master 9fed8b2)
 
-| boot, 0:10 | title, 0:30 |
-|---|---|
-| <img src="images/dvd-harness-2fd6d8a/the-next-tetris/boot.png" width="360"> | <img src="images/dvd-harness-2fd6d8a/the-next-tetris/title.png" width="360"> |
+| boot, 0:10 | disc-menu, 0:30 | title, 0:43 | demo, 0:50 |
+|---|---|---|---|
+| <img src="images/master-9fed8b2/the-next-tetris/boot.png" width="360"> | <img src="images/master-9fed8b2/the-next-tetris/disc-menu.png" width="360"> | <img src="images/master-9fed8b2/the-next-tetris/title.png" width="360"> | <img src="images/master-9fed8b2/the-next-tetris/demo.png" width="360"> |
 
 ## Releases and disc images
 
@@ -21,15 +21,13 @@ Only available with Toshiba players: bundled with the SD-2300, or by mail for se
 
 | Release | Tested on | Tested | Demo loops alike | Speed |
 |---|---|---|---|---|
+| [master 9fed8b2](Release-master-9fed8b2) | 2026-12-10 | 🟡 Title screen | – | – |
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🔴 Black screen | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🔴 Black screen | – | – |
 
 ## Reports
 
 - **an older version**, GameCompatibility.txt in the repository: Playable, very distorted music/speech.
+- **master 9fed8b2 with the N501 firmware ROM**, Test harness: Plays through the DVD player firmware: NUON intro, videos, its menus, and The Next Tetris's menu and demo games. No controller or remote input reaches the game, so it can't be played yet.
 
-## Known issue
-
-Black screen for 60 s; GameCompatibility.txt lists it as playable
-
-Test spec: [tests/games/the-next-tetris.toml](https://github.com/jim-edwards/NuanceResurrection/blob/dvd-harness/tests/games/the-next-tetris.toml)
+Test spec: [tests/games/the-next-tetris.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2/tests/games/the-next-tetris.toml)
