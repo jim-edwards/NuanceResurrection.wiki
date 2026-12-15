@@ -30,4 +30,4 @@ Only available with Toshiba players: bundled with the SD-2300, or by mail for se
 - **an older version**, GameCompatibility.txt in the repository: Playable, very distorted music/speech.
 - **master 9fed8b2 with the N501 firmware ROM**, Test harness: Plays through the DVD player firmware: NUON intro, videos, its menus, and The Next Tetris's menu and demo games. No controller or remote input reaches the game, so it can't be played yet.
 
-Test spec: [tests/games/the-next-tetris.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/the-next-tetris.toml)
+Test spec: [tests/games/the-next-tetris.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/the-next-tetris.toml)

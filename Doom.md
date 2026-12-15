@@ -31,4 +31,4 @@ Doom for NUON.
 - **an older version**, DemoCompatibility.txt in the repository: Original: hangs.
 - **master 9fed8b2**, Test harness: Shows its title screen and plays its first demo.
 
-Test spec: [tests/games/doom.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/doom.toml)
+Test spec: [tests/games/doom.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/doom.toml)

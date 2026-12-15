@@ -28,4 +28,4 @@ An Atari 800 emulator for NUON.
 
 - **master 9fed8b2**, Test harness: Shows the Atari's blue screen for a moment, then REMOVE CARTRIDGE, and stays there.
 
-Test spec: [tests/games/atari-800-emulator.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/atari-800-emulator.toml)
+Test spec: [tests/games/atari-800-emulator.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/atari-800-emulator.toml)

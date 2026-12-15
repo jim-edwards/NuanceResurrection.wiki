@@ -39,4 +39,4 @@ What the game plays by itself between showings of its title screen, recorded wit
 - **an older version**, GameCompatibility.txt in the repository: Playable, BUT some screen corruption when watching the Adventure intro, and minor gfx glitches during the race. Also some sporadic hangs or crashes (regression??).
 - **master 9fed8b2**, Test harness: Its three attract races play through; the freeze in the third one is gone since the BIOS runs the comm handlers on an interrupt stack (#121).
 
-Test spec: [tests/games/merlin-racing.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/merlin-racing.toml)
+Test spec: [tests/games/merlin-racing.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/merlin-racing.toml)

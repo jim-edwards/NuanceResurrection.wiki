@@ -37,4 +37,4 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/samegame-shapes.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/samegame-shapes.toml)
+Test spec: [tests/games/samegame-shapes.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/samegame-shapes.toml)

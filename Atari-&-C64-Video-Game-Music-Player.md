@@ -28,4 +28,4 @@ A player for Atari and Commodore 64 game music.
 
 - **master 9fed8b2**, Test harness: Shows its track list.
 
-Test spec: [tests/games/atari-c64-video-game-music-player.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/atari-c64-video-game-music-player.toml)
+Test spec: [tests/games/atari-c64-video-game-music-player.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/atari-c64-video-game-music-player.toml)

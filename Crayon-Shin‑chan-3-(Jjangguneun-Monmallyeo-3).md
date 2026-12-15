@@ -36,4 +36,4 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 - **an older version**, GameCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/crayon-shin-chan-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/crayon-shin-chan-3.toml)
+Test spec: [tests/games/crayon-shin-chan-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/crayon-shin-chan-3.toml)

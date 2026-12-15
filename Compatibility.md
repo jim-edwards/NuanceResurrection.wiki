@@ -1,13 +1,13 @@
-How each game does in **master 9fed8b2**, built from [`a6ed040`](https://github.com/jim-edwards/NuanceResurrection/commit/a6ed0401e5803b56896943bc242079733c5d10e6) and tested on 2026-12-10.
+How each game does in **master 9fed8b2**, built from [`e1f1e44`](https://github.com/jim-edwards/NuanceResurrection/commit/e1f1e44d86dc3a01d37356712aae7d6bc598a242) and tested on 2026-12-10.
 
-Upstream master 9fed8b2, with every pull request merged so far for 0.6.8 (among them the DVD player, MemAlloc from system RAM and libSYNTH audio), and the test harness. NUON-enhanced DVDs (the movies, the Interactive Sampler and The Next Tetris) play with a Samsung DVD-N501 firmware ROM supplied by the tester. The emulator was built from d878970; the later commits change only test specs and add the libretro test runner.
+Upstream master 9fed8b2, with every pull request merged so far for 0.6.8 (among them the DVD player, MemAlloc from system RAM and libSYNTH audio), and the test harness. NUON-enhanced DVDs (the movies, the Interactive Sampler and The Next Tetris) play with a Samsung DVD-N501 firmware ROM supplied by the tester. The emulator was built from d878970; the later commits change only test specs and add the libretro test runner. Bedazzled and both Planet of the Apes discs were added on 2026-12-14, with the same build.
 
 - **Status** is the maintainer's verdict after playing the game.
 - **Tested** is how far the automated run got on its own, without anyone playing: it boots, shows its title screen, or plays its demo loops (**Game loop**; **Demo loop buggy** when one of them goes wrong). ⚠️ marks a game that got less far than its status says it should.
 - A game's page has its screenshots, its demo loops as videos with sound, its history and reports.
 - A NUON-enhanced movie plays with a DVD player's firmware (Samsung DVD-N501). **Tested** says whether it got to its DVD **Menu** or **Plays the film**; its page has its NUON features, worked by a script of remote control presses and recorded like demo loops.
 
-Tested: In-game 5, Game loop 7, Title screen 17, Boots 2, Doesn't load 3, Not tested 10
+Tested: In-game 8, Game loop 7, Title screen 17, Boots 2, Doesn't load 3, Not tested 8
 
 ## Commercial games
 
@@ -68,9 +68,10 @@ Tested: In-game 5, Game loop 7, Title screen 17, Boots 2, Doesn't load 3, Not te
 
 |  | Movie | Status | Tested | Since dvd-harness 2fd6d8a |
 |---|---|---|---|---|
-|  | [Bedazzled](Bedazzled) | ⚪ Not rated | ⚪ Not tested |  |
+| <img src="images/master-9fed8b2/bedazzled/thumb.png" width="240"> | [Bedazzled](Bedazzled) | ⚪ Not rated | 🟡 Plays the film | was not tested |
 | <img src="images/master-9fed8b2/dr-dolittle-2/thumb.png" width="240"> | [Dr. Dolittle 2](Dr.-Dolittle-2) | ⚪ Not rated | 🟡 Plays the film |  |
-|  | [Planet of the Apes](Planet-of-the-Apes) | ⚪ Not rated | ⚪ Not tested |  |
+| <img src="images/master-9fed8b2/planet-of-the-apes/thumb.png" width="240"> | [Planet of the Apes](Planet-of-the-Apes) | ⚪ Not rated | 🟡 Plays the film | was not tested |
+| <img src="images/master-9fed8b2/planet-of-the-apes-disc-2/thumb.png" width="240"> | [Planet of the Apes (Disc 2)](Planet-of-the-Apes-%28Disc-2%29) | ⚪ Not rated | 🟡 Plays the film | new |
 | <img src="images/master-9fed8b2/buckaroo-banzai/thumb.png" width="240"> | [The Adventures of Buckaroo Banzai Across the 8th Dimension](The-Adventures-of-Buckaroo-Banzai-Across-the-8th-Dimension) | ⚪ Not rated | 🟡 Plays the film |  |
 
 ## Reporting a problem

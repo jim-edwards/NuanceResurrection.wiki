@@ -33,4 +33,4 @@ Bomb!, a homebrew game by Andreas Binner. (Andreas Binner)
 
 - **an older version**, DemoCompatibility.txt in the repository: Playable.
 
-Test spec: [tests/games/bomb.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/bomb.toml)
+Test spec: [tests/games/bomb.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/bomb.toml)

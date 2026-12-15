@@ -41,4 +41,4 @@ What the game plays by itself between showings of its title screen, recorded wit
 - **an older version**, GameCompatibility.txt in the repository: Unplayable. Will require MPEG playback, and proper reloading of code, etc.
 - **master 9fed8b2**, Test harness: Plays its intro film, shows its title menu, and plays both demo missions.
 
-Test spec: [tests/games/iron-soldier-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/iron-soldier-3.toml)
+Test spec: [tests/games/iron-soldier-3.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/iron-soldier-3.toml)

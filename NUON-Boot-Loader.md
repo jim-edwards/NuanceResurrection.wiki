@@ -25,4 +25,4 @@ Homebrew boot loader: a menu that starts the other programs on the disc (Chomp T
 | [dvd-harness 2fd6d8a](Release-dvd-harness-2fd6d8a) | 2026-12-10 | 🟠 Boots | – | – |
 | [master 7879c6b](Release-master-7879c6b) | 2026-12-05 | 🟠 Boots | – | – |
 
-Test spec: [tests/games/nuon-boot-loader.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/nuon-boot-loader.toml)
+Test spec: [tests/games/nuon-boot-loader.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/nuon-boot-loader.toml)

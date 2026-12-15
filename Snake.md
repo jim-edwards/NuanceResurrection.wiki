@@ -29,4 +29,4 @@ Homebrew Snake, by BeefMan.
 - **an older version**, DemoCompatibility.txt in the repository: Hangs.
 - **master 9fed8b2**, Test harness: Shows its title screen.
 
-Test spec: [tests/games/snake.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/snake.toml)
+Test spec: [tests/games/snake.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/snake.toml)

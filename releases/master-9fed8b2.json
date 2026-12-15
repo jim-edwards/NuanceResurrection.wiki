@@ -1,7 +1,7 @@
 {
  "release": "master 9fed8b2",
  "slug": "master-9fed8b2",
- "commit": "a6ed0401e5803b56896943bc242079733c5d10e6",
+ "commit": "e1f1e44d86dc3a01d37356712aae7d6bc598a242",
  "date": "2026-12-10",
  "games": {
   "ambient-monsters": {
@@ -46,8 +46,51 @@
   },
   "bedazzled": {
    "name": "Bedazzled",
-   "reached": "missing",
-   "demos": {}
+   "reached": "in-game",
+   "demos": {
+    "NUON-Enhanced Features": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Viddie: Liz Hurley Fashion Show": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Gamma Zoom: Liz Hurley, The Devil": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Hyper Slides": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Scene Selection": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Film: DISPLAY and NUON menu": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
   },
   "bomb": {
    "name": "Bomb",
@@ -322,8 +365,23 @@
   },
   "planet-of-the-apes": {
    "name": "Planet of the Apes",
-   "reached": "missing",
-   "demos": {}
+   "reached": "in-game",
+   "demos": {
+    "NUON menu": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    },
+    "Film: DISPLAY and ZOOM": {
+     "video_match": 1.0,
+     "audio_match": 1.0,
+     "audio_level": 0.0,
+     "moved": 0,
+     "reached": true
+    }
+   }
   },
   "ring-flyer": {
    "name": "Ring Flyer",
@@ -505,6 +563,11 @@
   "yaroze-classics": {
    "name": "Yaroze Classics",
    "reached": "title",
+   "demos": {}
+  },
+  "planet-of-the-apes-disc-2": {
+   "name": "Planet of the Apes (Disc 2)",
+   "reached": "in-game",
    "demos": {}
   }
  }

@@ -31,4 +31,4 @@ Skydiving shooter: fall through a city's skies and shoot down enemy flyers. TAKS
 - **an older version**, GameCompatibility.txt in the repository: Unplayable. Will require MPEG playback, and proper reloading of code, etc.
 - **master 9fed8b2**, Test harness: Shows its title screen, and starts and plays mission 1. Its intro and story clips need a presentation engine image: with the N501 ROM as [PresentationEngine] it stays on Loading..., and with the pe file unpacked from that ROM the screen stays black.
 
-Test spec: [tests/games/freefall-3050ad.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/freefall-3050ad.toml)
+Test spec: [tests/games/freefall-3050ad.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/freefall-3050ad.toml)

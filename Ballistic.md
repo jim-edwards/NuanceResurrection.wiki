@@ -37,4 +37,4 @@ What the game plays by itself between showings of its title screen, recorded wit
 
 - **an older version**, GameCompatibility.txt in the repository: Close to perfect.
 
-Test spec: [tests/games/ballistic.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/ballistic.toml)
+Test spec: [tests/games/ballistic.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/ballistic.toml)

@@ -24,4 +24,4 @@ The test run ended early: run ended with no report (exit code 2).
 
 The zip holds NUON.CD.2, a name the loader doesn't look for
 
-Test spec: [tests/games/nuon-synth-jukebox-v2.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r2/tests/games/nuon-synth-jukebox-v2.toml)
+Test spec: [tests/games/nuon-synth-jukebox-v2.toml](https://github.com/jim-edwards/NuanceResurrection/blob/compat/master-9fed8b2-r3/tests/games/nuon-synth-jukebox-v2.toml)
